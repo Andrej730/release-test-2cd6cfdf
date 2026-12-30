@@ -27,3 +27,10 @@ jobs:
         uses: actions/attest@v4
         with:
           subject-path: ./build/hello
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: hello
+          path: ./build/hello
+          if-no-files-found: error
